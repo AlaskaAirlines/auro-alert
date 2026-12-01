@@ -75,16 +75,18 @@ export class AuroAlert extends AuroElement {
       /**
        * Hides the alert from screen readers while keeping it visible.
        */
-      hiddenAudible:  { 
+      hiddenAudible:  {
         type: Boolean,
+        attribute: "hiddenaudible",
         reflect: true 
       },
 
       /**
        * Hides the alert visually while keeping it available to screen readers.
        */
-      hiddenVisually: { 
+      hiddenVisually: {
         type: Boolean,
+        attribute: "hiddenvisually",
         reflect: true 
       },
 
@@ -101,6 +103,7 @@ export class AuroAlert extends AuroElement {
        */
       noIcon: {
         type: Boolean,
+        attribute: "noicon",
         reflect: true,
       },
 
