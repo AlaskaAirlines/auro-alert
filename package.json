@@ -30,7 +30,7 @@
     "@aurodesignsystem/auro-icon": "^9.2.1",
     "@aurodesignsystem/auro-library": "^5.14.4",
     "@aurodesignsystem/design-tokens": "^9.4.3",
-    "@aurodesignsystem/webcorestylesheets": "^12.0.1",
+    "@aurodesignsystem/webcorestylesheets": "^13.0.0",
     "husky": "^9.1.7"
   },
   "browserslist": [
@@ -51,7 +51,7 @@
     "web components"
   ],
   "scripts": {
-    "build": "auro build",
+    "build": "auro build && auro cem-check --strict",
     "build:version": "node ./scripts/version.mjs",
     "dev": "auro dev -w -s",
     "dev:open": "auro dev -w -s --open",
@@ -82,6 +82,7 @@
   "files": [
     "dist/**/*",
     "demo/**/*",
+    "custom-elements.json",
     "CHANGELOG.md",
     "README.md",
     "LICENSE",
