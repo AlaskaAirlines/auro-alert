@@ -34,7 +34,7 @@ import tokensCss from "./styles/tokens.scss";
  * @summary An inline alert with icons and colors for error, success, warning, and information messages.
  * @customElement auro-alert
  *
- * @slot - Provide text for the alert. If using multiple lines, separate each line with `<p>` tags. Screen readers also hear a hidden type label before your text, such as "Warning." for `warning` alerts, so don't repeat the type in your message.
+ * @slot - Provide text for the alert. If using multiple lines, separate each line with `<p>` tags. Screen readers also hear a hidden type label before your text, such as "Warning." for `warning` alerts, so don't repeat the type in your message. {@category ui}
  * @csspart alert - The outer container that holds the icon and the message.
  * @csspart alert-content - The area next to the icon that holds the alert message.
  *
@@ -66,6 +66,7 @@ export class AuroAlert extends AuroElement {
 
       /**
        * Hides the alert both visually and from screen readers.
+       * @category ui
        */
       hidden: { 
         type: Boolean,
@@ -74,6 +75,7 @@ export class AuroAlert extends AuroElement {
 
       /**
        * Hides the alert from screen readers while keeping it visible.
+       * @category a11y
        */
       hiddenAudible:  {
         type: Boolean,
@@ -83,6 +85,7 @@ export class AuroAlert extends AuroElement {
 
       /**
        * Hides the alert visually while keeping it available to screen readers.
+       * @category a11y
        */
       hiddenVisually: {
         type: Boolean,
@@ -100,6 +103,7 @@ export class AuroAlert extends AuroElement {
       /**
        * Removes the icon from the alert. Applies only when `type` is set, because an alert without a type has no icon.
        * @relevantWhen type
+       * @category ui
        */
       noIcon: {
         type: Boolean,
@@ -118,6 +122,7 @@ export class AuroAlert extends AuroElement {
       /**
        * Sets the alert's purpose, which controls its icon and border color: `error`, `warning`, `success`, or `information`. Without a value, the alert shows no icon and uses a default border color. Screen readers announce `error`, `success`, and `warning` alerts right away because they set `role="alert"`, but `information` alerts set no role, so screen readers don't announce them automatically.
        * @type {'information' | 'error' | 'success' | 'warning'}
+       * @category ui
        */
       type: {
         type: String,
