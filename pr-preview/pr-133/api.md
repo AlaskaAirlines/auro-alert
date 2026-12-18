@@ -52,6 +52,8 @@ Shows an inline message that gives feedback about a user action, such as an erro
 | --ds-auro-alert-icon-color      | Color of the alert's icon.     |
 | --ds-auro-alert-text-color      | Color of the alert's text.     |
 <!-- AURO-GENERATED-CONTENT:END -->
+<!-- AURO-GENERATED-CONTENT:START (FILE:src=./../docs/pages/examples.md) -->
+<!-- The below content is automatically added from ./../docs/pages/examples.md -->
 
 ## Basic
 
@@ -65,7 +67,6 @@ Shows an inline message that gives feedback about a user action, such as an erro
 <span slot="trigger">See code</span>
 <!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/basic.html) -->
 <!-- The below code snippet is automatically added from ./../apiExamples/basic.html -->
-
 <pre class="language-html"><code class="language-html">&lt;auro-alert&gt;This is a default alert with no type set.&lt;/auro-alert&gt;</code></pre>
 <!-- AURO-GENERATED-CONTENT:END -->
 </auro-accordion>
@@ -86,7 +87,6 @@ Use the `hidden` attribute to hide the alert both visually and from screen reade
 <span slot="trigger">See code</span>
 <!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/hidden.html) -->
 <!-- The below code snippet is automatically added from ./../apiExamples/hidden.html -->
-
 <pre class="language-html"><code class="language-html">&lt;auro-alert hidden type="error"&gt;This content is hidden visually and from screen readers.&lt;/auro-alert&gt;</code></pre>
 <!-- AURO-GENERATED-CONTENT:END -->
 </auro-accordion>
@@ -105,7 +105,6 @@ Use the `hiddenAudible` attribute to hide the alert from screen readers while ke
 <span slot="trigger">See code</span>
 <!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/hidden-audible.html) -->
 <!-- The below code snippet is automatically added from ./../apiExamples/hidden-audible.html -->
-
 <pre class="language-html"><code class="language-html">&lt;auro-alert hiddenAudible type="error"&gt;This content is hidden from screen readers.&lt;/auro-alert&gt;</code></pre>
 <!-- AURO-GENERATED-CONTENT:END -->
 </auro-accordion>
@@ -124,7 +123,6 @@ Use the `hiddenVisually` attribute to hide the alert visually while screen reade
 <span slot="trigger">See code</span>
 <!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/hidden-visually.html) -->
 <!-- The below code snippet is automatically added from ./../apiExamples/hidden-visually.html -->
-
 <pre class="language-html"><code class="language-html">&lt;auro-alert hiddenVisually type="error"&gt;This content is hidden visually, but screen readers still read it.&lt;/auro-alert&gt;</code></pre>
 <!-- AURO-GENERATED-CONTENT:END -->
 </auro-accordion>
@@ -149,7 +147,6 @@ Use the `noIcon` attribute to remove the icon from the alert UI when the `type` 
 <span slot="trigger">See code</span>
 <!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/type-noicon.html) -->
 <!-- The below code snippet is automatically added from ./../apiExamples/type-noicon.html -->
-
 <pre class="language-html"><code class="language-html">&lt;auro-alert noIcon type="error"&gt;Transaction failed.&lt;/auro-alert&gt;
 &lt;br /&gt;
 &lt;auro-alert noIcon type="information"&gt;You are confirmed on Flight 20 to Aruba.&lt;/auro-alert&gt;
@@ -181,7 +178,6 @@ Each type also adds a hidden label that screen readers hear before your text, su
 <span slot="trigger">See code</span>
 <!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/type.html) -->
 <!-- The below code snippet is automatically added from ./../apiExamples/type.html -->
-
 <pre class="language-html"><code class="language-html">&lt;auro-alert type="error"&gt;Transaction failed.&lt;/auro-alert&gt;
 &lt;br /&gt;
 &lt;auro-alert type="information"&gt;You are confirmed on Flight 20 to Aruba.&lt;/auro-alert&gt;
@@ -211,7 +207,6 @@ If you need to present multiple lines in the same alert, wrap each line in a `<p
 <span slot="trigger">See code</span>
 <!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/multiline.html) -->
 <!-- The below code snippet is automatically added from ./../apiExamples/multiline.html -->
-
 <pre class="language-html"><code class="language-html">&lt;auro-alert type="error"&gt;
   &lt;p&gt;This is error message 1.&lt;/p&gt;
   &lt;p&gt;This is error message 2.&lt;/p&gt;
@@ -228,10 +223,10 @@ Put your own content in the default slot to replace the standard alert text. The
 <!-- The below content is automatically added from ./../apiExamples/custom-content.html -->
 <auro-alert type="information">
 <style>
-      .contentWrapper { padding-top: .25rem; }
-      .contentWrapper * { line-height: 1.2 !important; font-size: var(--ds-text-body-size-sm); }
-      .leanPara { margin: 0 0 var(--ds-size-xs) 0 !important; }
-      .unstyled { padding-left: 20px; }
+    .contentWrapper { padding-top: .25rem; }
+    .contentWrapper * { line-height: 1.2 !important; font-size: var(--ds-text-body-size-sm); }
+    .leanPara { margin: 0 0 var(--ds-size-xs) 0 !important; }
+    .unstyled { padding-left: 20px; }
 </style>
 <div class="contentWrapper leanPara">
 <p class="leanPara">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Interdum varius sit amet mattis vulputate.</p>
@@ -242,7 +237,7 @@ Put your own content in the default slot to replace the standard alert text. The
 </ul>
 <p class="leanPara">Sem viverra aliquet eget sit amet tellus cras adipiscing enim. Porttitor rhoncus dolor purus non enim. Sit amet nulla facilisi morbi tempus iaculis urna id. Nec ullamcorper sit amet risus nullam eget felis.</p>
 <p class="fineprint" style="margin: 0;">
-        * Non arcu risus quis varius quam quisque id. Euismod elementum nisi quis eleifend quam adipiscing vitae proin sagittis. Nec feugiat nisl pretium fusce id velit ut tortor.
+      * Non arcu risus quis varius quam quisque id. Euismod elementum nisi quis eleifend quam adipiscing vitae proin sagittis. Nec feugiat nisl pretium fusce id velit ut tortor.
 </p>
 </div>
 </auro-alert>
@@ -252,7 +247,6 @@ Put your own content in the default slot to replace the standard alert text. The
 <span slot="trigger">See code</span>
 <!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/custom-content.html) -->
 <!-- The below code snippet is automatically added from ./../apiExamples/custom-content.html -->
-
 <pre class="language-html"><code class="language-html">&lt;auro-alert type="information"&gt;
   &lt;style&gt;
     .contentWrapper { padding-top: .25rem; }
@@ -282,7 +276,6 @@ Restyle the component by changing the values of the following tokens.
 
 <!-- AURO-GENERATED-CONTENT:START (CODE:src=./../src/styles/tokens.scss) -->
 <!-- The below code snippet is automatically added from ./../src/styles/tokens.scss -->
-
 <pre class="language-scss"><code class="language-scss">@use '@aurodesignsystem/design-tokens/dist/themes/alaska/SCSSVariables--alaska' as v;
 &#10;:host {
   --ds-auro-alert-border-color: var(--ds-basic-color-status-default, #{v.$ds-basic-color-status-default});
@@ -290,4 +283,5 @@ Restyle the component by changing the values of the following tokens.
   --ds-auro-alert-icon-color: transparent;
   --ds-auro-alert-text-color: var(--ds-basic-color-texticon-default, #{v.$ds-basic-color-texticon-default});
 }</code></pre>
+<!-- AURO-GENERATED-CONTENT:END -->
 <!-- AURO-GENERATED-CONTENT:END -->
